@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 12:02",
+ "updated": "2026-12-11 13:38",
  "source": "TFF",
  "tables": [
   {
@@ -485,6 +485,20 @@
      "rank": 10
     },
     {
+     "teamId": 3661,
+     "team": "Eminevim Ümraniyespor",
+     "p": 17,
+     "w": 5,
+     "d": 7,
+     "l": 5,
+     "gf": 23,
+     "ga": 19,
+     "pts": 22,
+     "zone": "",
+     "desc": "",
+     "rank": 11
+    },
+    {
      "teamId": 82,
      "team": "Muğlaspor",
      "p": 17,
@@ -496,7 +510,7 @@
      "pts": 22,
      "zone": "",
      "desc": "",
-     "rank": 11
+     "rank": 12
     },
     {
      "teamId": 3602,
@@ -508,20 +522,6 @@
      "gf": 17,
      "ga": 22,
      "pts": 20,
-     "zone": "",
-     "desc": "",
-     "rank": 12
-    },
-    {
-     "teamId": 3661,
-     "team": "Eminevim Ümraniyespor",
-     "p": 16,
-     "w": 4,
-     "d": 7,
-     "l": 5,
-     "gf": 20,
-     "ga": 17,
-     "pts": 19,
      "zone": "",
      "desc": "",
      "rank": 13
@@ -613,12 +613,12 @@
     {
      "teamId": 3593,
      "team": "Boluspor",
-     "p": 16,
+     "p": 17,
      "w": 1,
      "d": 2,
-     "l": 13,
-     "gf": 7,
-     "ga": 34,
+     "l": 14,
+     "gf": 9,
+     "ga": 37,
      "pts": 5,
      "zone": "down",
      "desc": "",
@@ -2099,12 +2099,12 @@
      "teamId": 4228,
      "team": "Yeni Mersin İdmanyurdu Futbol",
      "p": 15,
-     "w": 9,
-     "d": 2,
+     "w": 10,
+     "d": 1,
      "l": 4,
-     "gf": 24,
-     "ga": 15,
-     "pts": 29,
+     "gf": 26,
+     "ga": 14,
+     "pts": 31,
      "zone": "",
      "desc": "",
      "rank": 6
@@ -2212,11 +2212,11 @@
      "team": "Adana Adaletgücü Spor Sportif Faaliyetler",
      "p": 15,
      "w": 4,
-     "d": 2,
-     "l": 9,
-     "gf": 21,
-     "ga": 32,
-     "pts": 14,
+     "d": 1,
+     "l": 10,
+     "gf": 20,
+     "ga": 34,
+     "pts": 13,
      "zone": "",
      "desc": "",
      "rank": 14
@@ -2300,8 +2300,8 @@
      "home": "Adana Adaletgücü Spor Sportif Faaliyetler",
      "awayId": 4228,
      "away": "Yeni Mersin İdmanyurdu Futbol",
-     "hs": 1,
-     "as": 1
+     "hs": 0,
+     "as": 3
     },
     {
      "homeId": 3666,
