@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 13:38",
+ "updated": "2026-12-12 13:44",
  "source": "TFF",
  "tables": [
   {
@@ -38,6 +38,20 @@
      "rank": 2
     },
     {
+     "teamId": 3678,
+     "team": "Amed Sportif Faaliyetler",
+     "p": 15,
+     "w": 9,
+     "d": 3,
+     "l": 3,
+     "gf": 35,
+     "ga": 19,
+     "pts": 30,
+     "zone": "",
+     "desc": "",
+     "rank": 3
+    },
+    {
      "teamId": 3590,
      "team": "Beşiktaş",
      "p": 14,
@@ -47,20 +61,6 @@
      "gf": 34,
      "ga": 17,
      "pts": 29,
-     "zone": "",
-     "desc": "",
-     "rank": 3
-    },
-    {
-     "teamId": 3678,
-     "team": "Amed Sportif Faaliyetler",
-     "p": 14,
-     "w": 8,
-     "d": 3,
-     "l": 3,
-     "gf": 31,
-     "ga": 19,
-     "pts": 27,
      "zone": "",
      "desc": "",
      "rank": 4
@@ -152,12 +152,12 @@
     {
      "teamId": 3199,
      "team": "Arca Çorum FK",
-     "p": 14,
+     "p": 15,
      "w": 5,
      "d": 1,
-     "l": 8,
+     "l": 9,
      "gf": 23,
-     "ga": 29,
+     "ga": 33,
      "pts": 16,
      "zone": "",
      "desc": "",
@@ -443,6 +443,20 @@
      "rank": 7
     },
     {
+     "teamId": 52,
+     "team": "Antalyaspor",
+     "p": 18,
+     "w": 8,
+     "d": 3,
+     "l": 7,
+     "gf": 27,
+     "ga": 25,
+     "pts": 27,
+     "zone": "",
+     "desc": "",
+     "rank": 8
+    },
+    {
      "teamId": 8758,
      "team": "Mardin 1969spor",
      "p": 16,
@@ -452,20 +466,6 @@
      "gf": 20,
      "ga": 18,
      "pts": 25,
-     "zone": "",
-     "desc": "",
-     "rank": 8
-    },
-    {
-     "teamId": 52,
-     "team": "Antalyaspor",
-     "p": 17,
-     "w": 7,
-     "d": 3,
-     "l": 7,
-     "gf": 25,
-     "ga": 24,
-     "pts": 24,
      "zone": "",
      "desc": "",
      "rank": 9
@@ -529,12 +529,12 @@
     {
      "teamId": 2861,
      "team": "Manisa",
-     "p": 17,
+     "p": 18,
      "w": 4,
      "d": 6,
-     "l": 7,
-     "gf": 25,
-     "ga": 26,
+     "l": 8,
+     "gf": 26,
+     "ga": 28,
      "pts": 18,
      "zone": "",
      "desc": "",
