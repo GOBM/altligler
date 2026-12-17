@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 04:37",
+ "updated": "2026-12-18 02:53",
  "source": "TFF",
  "tables": [
   {
@@ -471,6 +471,20 @@
      "rank": 9
     },
     {
+     "teamId": 8758,
+     "team": "Mardin 1969spor",
+     "p": 18,
+     "w": 7,
+     "d": 5,
+     "l": 6,
+     "gf": 21,
+     "ga": 20,
+     "pts": 26,
+     "zone": "",
+     "desc": "",
+     "rank": 10
+    },
+    {
      "teamId": 3661,
      "team": "Eminevim Ümraniyespor",
      "p": 18,
@@ -478,20 +492,6 @@
      "d": 7,
      "l": 5,
      "gf": 25,
-     "ga": 19,
-     "pts": 25,
-     "zone": "",
-     "desc": "",
-     "rank": 10
-    },
-    {
-     "teamId": 8758,
-     "team": "Mardin 1969spor",
-     "p": 17,
-     "w": 7,
-     "d": 4,
-     "l": 6,
-     "gf": 20,
      "ga": 19,
      "pts": 25,
      "zone": "",
@@ -515,13 +515,13 @@
     {
      "teamId": 3602,
      "team": "SMS Grup Sarıyer",
-     "p": 17,
+     "p": 18,
      "w": 5,
-     "d": 5,
+     "d": 6,
      "l": 7,
-     "gf": 17,
-     "ga": 24,
-     "pts": 20,
+     "gf": 18,
+     "ga": 25,
+     "pts": 21,
      "zone": "",
      "desc": "",
      "rank": 13
