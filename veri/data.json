@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 02:51",
+ "updated": "2026-12-22 05:24",
  "source": "TFF",
  "tables": [
   {
@@ -40,12 +40,12 @@
     {
      "teamId": 3596,
      "team": "Trabzonspor",
-     "p": 15,
+     "p": 16,
      "w": 11,
      "d": 1,
-     "l": 3,
+     "l": 4,
      "gf": 32,
-     "ga": 11,
+     "ga": 12,
      "pts": 34,
      "zone": "",
      "desc": "",
@@ -66,6 +66,20 @@
      "rank": 4
     },
     {
+     "teamId": 132,
+     "team": "Kocaelispor",
+     "p": 16,
+     "w": 9,
+     "d": 3,
+     "l": 4,
+     "gf": 21,
+     "ga": 14,
+     "pts": 30,
+     "zone": "",
+     "desc": "",
+     "rank": 5
+    },
+    {
      "teamId": 3592,
      "team": "Fenerbahçe",
      "p": 16,
@@ -77,7 +91,7 @@
      "pts": 28,
      "zone": "",
      "desc": "",
-     "rank": 5
+     "rank": 6
     },
     {
      "teamId": 39,
@@ -89,20 +103,6 @@
      "gf": 23,
      "ga": 16,
      "pts": 28,
-     "zone": "",
-     "desc": "",
-     "rank": 6
-    },
-    {
-     "teamId": 132,
-     "team": "Kocaelispor",
-     "p": 15,
-     "w": 8,
-     "d": 3,
-     "l": 4,
-     "gf": 20,
-     "ga": 14,
-     "pts": 27,
      "zone": "",
      "desc": "",
      "rank": 7
@@ -280,6 +280,14 @@
      "as": 0
     },
     {
+     "homeId": 3665,
+     "home": "İstanbul Başakşehir FK",
+     "awayId": 4123,
+     "away": "Erzurumspor FK",
+     "hs": 1,
+     "as": 1
+    },
+    {
      "homeId": 3600,
      "home": "Tümosan Konyaspor",
      "awayId": 3610,
@@ -296,11 +304,11 @@
      "as": 1
     },
     {
-     "homeId": 3665,
-     "home": "İstanbul Başakşehir FK",
-     "awayId": 4123,
-     "away": "Erzurumspor FK",
-     "hs": 1,
+     "homeId": 3606,
+     "home": "Gençlerbirliği",
+     "awayId": 3199,
+     "away": "Arca Çorum FK",
+     "hs": 2,
      "as": 1
     },
     {
@@ -320,11 +328,11 @@
      "as": 1
     },
     {
-     "homeId": 3606,
-     "home": "Gençlerbirliği",
-     "awayId": 3199,
-     "away": "Arca Çorum FK",
-     "hs": 2,
+     "homeId": 3596,
+     "home": "Trabzonspor",
+     "awayId": 132,
+     "away": "Kocaelispor",
+     "hs": 0,
      "as": 1
     }
    ]
@@ -449,6 +457,20 @@
      "rank": 8
     },
     {
+     "teamId": 8758,
+     "team": "Mardin 1969spor",
+     "p": 19,
+     "w": 7,
+     "d": 6,
+     "l": 6,
+     "gf": 22,
+     "ga": 21,
+     "pts": 27,
+     "zone": "",
+     "desc": "",
+     "rank": 9
+    },
+    {
      "teamId": 3611,
      "team": "Mısırlıcomtr Fatih Karagümrük",
      "p": 19,
@@ -457,20 +479,6 @@
      "l": 7,
      "gf": 26,
      "ga": 23,
-     "pts": 26,
-     "zone": "",
-     "desc": "",
-     "rank": 9
-    },
-    {
-     "teamId": 8758,
-     "team": "Mardin 1969spor",
-     "p": 18,
-     "w": 7,
-     "d": 5,
-     "l": 6,
-     "gf": 21,
-     "ga": 20,
      "pts": 26,
      "zone": "",
      "desc": "",
@@ -505,29 +513,29 @@
      "rank": 12
     },
     {
-     "teamId": 3602,
-     "team": "SMS Grup Sarıyer",
-     "p": 18,
+     "teamId": 2861,
+     "team": "Manisa",
+     "p": 19,
      "w": 5,
      "d": 6,
-     "l": 7,
-     "gf": 18,
-     "ga": 25,
+     "l": 8,
+     "gf": 32,
+     "ga": 30,
      "pts": 21,
      "zone": "",
      "desc": "",
      "rank": 13
     },
     {
-     "teamId": 2861,
-     "team": "Manisa",
-     "p": 18,
-     "w": 4,
+     "teamId": 3602,
+     "team": "SMS Grup Sarıyer",
+     "p": 19,
+     "w": 5,
      "d": 6,
      "l": 8,
-     "gf": 26,
-     "ga": 28,
-     "pts": 18,
+     "gf": 20,
+     "ga": 31,
+     "pts": 21,
      "zone": "",
      "desc": "",
      "rank": 14
@@ -549,13 +557,13 @@
     {
      "teamId": 3623,
      "team": "Orfa Yapı Pendikspor Futbol",
-     "p": 18,
+     "p": 19,
      "w": 4,
-     "d": 5,
+     "d": 6,
      "l": 9,
-     "gf": 19,
-     "ga": 30,
-     "pts": 17,
+     "gf": 20,
+     "ga": 31,
+     "pts": 18,
      "zone": "",
      "desc": "",
      "rank": 16
@@ -627,19 +635,19 @@
      "as": 0
     },
     {
+     "homeId": 3611,
+     "home": "Mısırlıcomtr Fatih Karagümrük",
+     "awayId": 4824,
+     "away": "Bodrum FK",
+     "hs": 1,
+     "as": 2
+    },
+    {
      "homeId": 72,
      "home": "Metro Holding Kayserispor",
      "awayId": 3593,
      "away": "Boluspor",
      "hs": 1,
-     "as": 1
-    },
-    {
-     "homeId": 964,
-     "home": "Turka Esenler Erokspor",
-     "awayId": 130,
-     "away": "Bandırmaspor",
-     "hs": 8,
      "as": 1
     },
     {
@@ -651,20 +659,12 @@
      "as": 2
     },
     {
-     "homeId": 3611,
-     "home": "Mısırlıcomtr Fatih Karagümrük",
-     "awayId": 4824,
-     "away": "Bodrum FK",
-     "hs": 1,
-     "as": 2
-    },
-    {
-     "homeId": 82,
-     "home": "Muğlaspor",
-     "awayId": 6,
-     "away": "Keçtaş Ankara Keçiörengücü",
-     "hs": 1,
-     "as": 3
+     "homeId": 964,
+     "home": "Turka Esenler Erokspor",
+     "awayId": 130,
+     "away": "Bandırmaspor",
+     "hs": 8,
+     "as": 1
     },
     {
      "homeId": 3617,
@@ -675,12 +675,36 @@
      "as": 0
     },
     {
+     "homeId": 82,
+     "home": "Muğlaspor",
+     "awayId": 6,
+     "away": "Keçtaş Ankara Keçiörengücü",
+     "hs": 1,
+     "as": 3
+    },
+    {
      "homeId": 9387,
      "home": "Alagöz Holding Iğdır",
      "awayId": 2020,
      "away": "Artı Değer Vanspor",
      "hs": 2,
      "as": 0
+    },
+    {
+     "homeId": 2861,
+     "home": "Manisa",
+     "awayId": 3602,
+     "away": "SMS Grup Sarıyer",
+     "hs": 6,
+     "as": 2
+    },
+    {
+     "homeId": 8758,
+     "home": "Mardin 1969spor",
+     "awayId": 3623,
+     "away": "Orfa Yapı Pendikspor Futbol",
+     "hs": 1,
+     "as": 1
     }
    ]
   },
@@ -946,19 +970,11 @@
    ],
    "results": [
     {
-     "homeId": 6496,
-     "home": "68 Aksaray Belediyespor",
-     "awayId": 1120,
-     "away": "Menemen",
-     "hs": 5,
-     "as": 1
-    },
-    {
-     "homeId": 2720,
-     "home": "Aliağa Futbol",
-     "awayId": 121,
-     "away": "Hatayspor",
-     "hs": 2,
+     "homeId": 746,
+     "home": "Güzide Gebzespor",
+     "awayId": 5044,
+     "away": "Çorlu Spor 1947",
+     "hs": 3,
      "as": 0
     },
     {
@@ -970,6 +986,14 @@
      "as": 0
     },
     {
+     "homeId": 2720,
+     "home": "Aliağa Futbol",
+     "awayId": 121,
+     "away": "Hatayspor",
+     "hs": 2,
+     "as": 0
+    },
+    {
      "homeId": 8722,
      "home": "Muşspor",
      "awayId": 31,
@@ -978,28 +1002,12 @@
      "as": 0
     },
     {
-     "homeId": 746,
-     "home": "Güzide Gebzespor",
-     "awayId": 5044,
-     "away": "Çorlu Spor 1947",
-     "hs": 3,
-     "as": 0
-    },
-    {
-     "homeId": 4355,
-     "home": "Ankaraspor",
-     "awayId": 37,
-     "away": "Seza Çimento Elazığspor",
-     "hs": 0,
-     "as": 3
-    },
-    {
-     "homeId": 3603,
-     "home": "Adana Demirspor",
-     "awayId": 6039,
-     "away": "Arkent Arnavutköy Belediyesi Futbol SK",
-     "hs": 2,
-     "as": 2
+     "homeId": 6496,
+     "home": "68 Aksaray Belediyespor",
+     "awayId": 1120,
+     "away": "Menemen",
+     "hs": 5,
+     "as": 1
     },
     {
      "homeId": 10300,
@@ -1010,12 +1018,28 @@
      "as": 4
     },
     {
+     "homeId": 4355,
+     "home": "Ankaraspor",
+     "awayId": 37,
+     "away": "Seza Çimento Elazığspor",
+     "hs": 0,
+     "as": 3
+    },
+    {
      "homeId": 3276,
      "home": "İnegöl Kafkasspor",
      "awayId": 3641,
      "away": "Efor Çay Erbaaspor",
      "hs": 2,
      "as": 1
+    },
+    {
+     "homeId": 3603,
+     "home": "Adana Demirspor",
+     "awayId": 6039,
+     "away": "Arkent Arnavutköy Belediyesi Futbol SK",
+     "hs": 2,
+     "as": 2
     }
    ]
   },
@@ -1267,14 +1291,6 @@
    ],
    "results": [
     {
-     "homeId": 3096,
-     "home": "Beyoğlu Yeni Çarşı",
-     "awayId": 9498,
-     "away": "Adana 01 SK",
-     "hs": 1,
-     "as": 1
-    },
-    {
      "homeId": 2035,
      "home": "Erzincan",
      "awayId": 2375,
@@ -1283,12 +1299,20 @@
      "as": 2
     },
     {
-     "homeId": 3594,
-     "home": "Sakaryaspor",
-     "awayId": 58,
-     "away": "Fethiyespor",
-     "hs": 0,
+     "homeId": 3096,
+     "home": "Beyoğlu Yeni Çarşı",
+     "awayId": 9498,
+     "away": "Adana 01 SK",
+     "hs": 1,
      "as": 1
+    },
+    {
+     "homeId": 4258,
+     "home": "Ekinciler İskenderunspor",
+     "awayId": 9908,
+     "away": "Akedaş Kahramanmaraş İstiklalspor",
+     "hs": 0,
+     "as": 3
     },
     {
      "homeId": 4910,
@@ -1296,22 +1320,6 @@
      "awayId": 3595,
      "away": "MKE Ankaragücü",
      "hs": 2,
-     "as": 3
-    },
-    {
-     "homeId": 11,
-     "home": "Ankara Demirspor",
-     "awayId": 131,
-     "away": "Sultan Su İnegölspor",
-     "hs": 3,
-     "as": 2
-    },
-    {
-     "homeId": 7632,
-     "home": "12 Bingölspor",
-     "awayId": 3292,
-     "away": "Karacabey Belediyespor",
-     "hs": 1,
      "as": 3
     },
     {
@@ -1323,12 +1331,28 @@
      "as": 1
     },
     {
-     "homeId": 4258,
-     "home": "Ekinciler İskenderunspor",
-     "awayId": 9908,
-     "away": "Akedaş Kahramanmaraş İstiklalspor",
-     "hs": 0,
+     "homeId": 7632,
+     "home": "12 Bingölspor",
+     "awayId": 3292,
+     "away": "Karacabey Belediyespor",
+     "hs": 1,
      "as": 3
+    },
+    {
+     "homeId": 3594,
+     "home": "Sakaryaspor",
+     "awayId": 58,
+     "away": "Fethiyespor",
+     "hs": 0,
+     "as": 1
+    },
+    {
+     "homeId": 11,
+     "home": "Ankara Demirspor",
+     "awayId": 131,
+     "away": "Sultan Su İnegölspor",
+     "hs": 3,
+     "as": 2
     }
    ]
   },
@@ -1602,12 +1626,12 @@
      "as": 0
     },
     {
-     "homeId": 2434,
-     "home": "Zonguldakspor",
-     "awayId": 42,
-     "away": "Galataspor",
-     "hs": 2,
-     "as": 1
+     "homeId": 4933,
+     "home": "Fatsa Belediyespor",
+     "awayId": 4491,
+     "away": "Kartal Bulvar Kartalimenspor",
+     "hs": 0,
+     "as": 0
     },
     {
      "homeId": 1092,
@@ -1618,28 +1642,20 @@
      "as": 1
     },
     {
+     "homeId": 2434,
+     "home": "Zonguldakspor",
+     "awayId": 42,
+     "away": "Galataspor",
+     "hs": 2,
+     "as": 1
+    },
+    {
      "homeId": 3662,
      "home": "Pazarspor",
      "awayId": 2744,
      "away": "Beykoz Anadoluspor",
      "hs": 3,
      "as": 2
-    },
-    {
-     "homeId": 4933,
-     "home": "Fatsa Belediyespor",
-     "awayId": 4491,
-     "away": "Kartal Bulvar Kartalimenspor",
-     "hs": 0,
-     "as": 0
-    },
-    {
-     "homeId": 3640,
-     "home": "Gölcükspor",
-     "awayId": 3690,
-     "away": "Kdz.ereğli 1980spor",
-     "hs": 3,
-     "as": 1
     },
     {
      "homeId": 4485,
@@ -1664,6 +1680,14 @@
      "away": "Yalova FK 77spor",
      "hs": 2,
      "as": 2
+    },
+    {
+     "homeId": 3640,
+     "home": "Gölcükspor",
+     "awayId": 3690,
+     "away": "Kdz.ereğli 1980spor",
+     "hs": 3,
+     "as": 1
     }
    ]
   },
@@ -1929,10 +1953,10 @@
    ],
    "results": [
     {
-     "homeId": 1841,
-     "home": "Kepez Spor Futbol",
-     "awayId": 136,
-     "away": "Bigaspor",
+     "homeId": 105,
+     "home": "Ayvalıkgücü Belediyespor",
+     "awayId": 8550,
+     "away": "Bursa Yıldırımspor",
      "hs": 3,
      "as": 2
     },
@@ -1953,10 +1977,10 @@
      "as": 1
     },
     {
-     "homeId": 105,
-     "home": "Ayvalıkgücü Belediyespor",
-     "awayId": 8550,
-     "away": "Bursa Yıldırımspor",
+     "homeId": 1841,
+     "home": "Kepez Spor Futbol",
+     "awayId": 136,
+     "away": "Bigaspor",
      "hs": 3,
      "as": 2
     },
@@ -1969,20 +1993,12 @@
      "as": 1
     },
     {
-     "homeId": 3598,
-     "home": "Karşıyaka",
-     "awayId": 6835,
-     "away": "1922 Akşehirspor",
-     "hs": 3,
-     "as": 1
-    },
-    {
-     "homeId": 3808,
-     "home": "Alanya 1221 Futbolspor",
-     "awayId": 5155,
-     "away": "Uşakspor",
+     "homeId": 4274,
+     "home": "Bucaspor 1928",
+     "awayId": 3,
+     "away": "Eskişehirspor",
      "hs": 1,
-     "as": 1
+     "as": 3
     },
     {
      "homeId": 4152,
@@ -1993,12 +2009,20 @@
      "as": 4
     },
     {
-     "homeId": 4274,
-     "home": "Bucaspor 1928",
-     "awayId": 3,
-     "away": "Eskişehirspor",
+     "homeId": 3808,
+     "home": "Alanya 1221 Futbolspor",
+     "awayId": 5155,
+     "away": "Uşakspor",
      "hs": 1,
-     "as": 3
+     "as": 1
+    },
+    {
+     "homeId": 3598,
+     "home": "Karşıyaka",
+     "awayId": 6835,
+     "away": "1922 Akşehirspor",
+     "hs": 3,
+     "as": 1
     }
    ]
   },
@@ -2264,28 +2288,12 @@
    ],
    "results": [
     {
-     "homeId": 4844,
-     "home": "Malatya Yeşilyurtspor",
-     "awayId": 4228,
-     "away": "Yeni Mersin İdmanyurdu Futbol",
-     "hs": 1,
-     "as": 0
-    },
-    {
      "homeId": 3840,
      "home": "Bitlis 1916 Futbolspor",
      "awayId": 7890,
      "away": "Ağrı 1970spor",
      "hs": 3,
      "as": 1
-    },
-    {
-     "homeId": 8742,
-     "home": "Adana Adaletgücü Spor Sportif Faaliyetler",
-     "awayId": 186,
-     "away": "Kırıkkale Fkspor",
-     "hs": 2,
-     "as": 4
     },
     {
      "homeId": 4499,
@@ -2296,20 +2304,20 @@
      "as": 0
     },
     {
-     "homeId": 165,
-     "home": "Karaman",
-     "awayId": 7787,
-     "away": "Yozgat Belediyesi Bozokspor",
+     "homeId": 4844,
+     "home": "Malatya Yeşilyurtspor",
+     "awayId": 4228,
+     "away": "Yeni Mersin İdmanyurdu Futbol",
      "hs": 1,
-     "as": 3
+     "as": 0
     },
     {
-     "homeId": 10337,
-     "home": "Eti Gübre Mazıdağı Fosfatspor",
-     "awayId": 4398,
-     "away": "Açıkalın Erciyes 38 Futbolspor",
-     "hs": 1,
-     "as": 1
+     "homeId": 8742,
+     "home": "Adana Adaletgücü Spor Sportif Faaliyetler",
+     "awayId": 186,
+     "away": "Kırıkkale Fkspor",
+     "hs": 2,
+     "as": 4
     },
     {
      "homeId": 9399,
@@ -2325,6 +2333,22 @@
      "awayId": 3196,
      "away": "Diyarbekirspor",
      "hs": 5,
+     "as": 1
+    },
+    {
+     "homeId": 165,
+     "home": "Karaman",
+     "awayId": 7787,
+     "away": "Yozgat Belediyesi Bozokspor",
+     "hs": 1,
+     "as": 3
+    },
+    {
+     "homeId": 10337,
+     "home": "Eti Gübre Mazıdağı Fosfatspor",
+     "awayId": 4398,
+     "away": "Açıkalın Erciyes 38 Futbolspor",
+     "hs": 1,
      "as": 1
     },
     {
